@@ -1,6 +1,6 @@
 /* invest-mirror service worker — 앱 껍데기(HTML/CSS/JS/아이콘)만 오프라인 캐시.
  * 사용자 데이터(.json)는 캐시하지 않고 localStorage에만 저장된다. */
-const CACHE = 'invest-mirror-v1';
+const CACHE = 'invest-mirror-v2';
 const ASSETS = [
   './',
   './index.html',

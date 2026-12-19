@@ -155,6 +155,8 @@ main { padding: 4px 16px 0; }
 .sev-high { background: var(--red-weak); color: var(--red); }
 .sev-medium { background: var(--amber-bg); color: var(--amber-text); }
 .sev-low { background: #F2F4F6; color: var(--sub); }
+.sev-ok { background: var(--green-weak); color: var(--green-deep); }
+.disc-gap.ok { color: var(--green-deep); }
 
 /* ---------- 탭 2: 거울 ---------- */
 .hbar-list { margin-top: 12px; }
@@ -224,6 +226,19 @@ main { padding: 4px 16px 0; }
 .warn ul { margin: 9px 0 0; padding-left: 16px; }
 .warn li { font-size: 11.5px; color: #7A4B00; line-height: 1.55; margin-bottom: 2px; }
 .warn .basis-note { font-size: 11px; color: #9A7436; margin-top: 8px; line-height: 1.5; }
+
+.ok-badge { display: inline-block; font-size: 10.5px; font-weight: 800; color: var(--green-deep); background: var(--green-weak); border: 1px solid #BFEBD9; padding: 3px 7px; border-radius: 8px; vertical-align: 2px; margin-left: 4px; }
+.ok-note { background: var(--green-weak); border: 1px solid #BFEBD9; border-radius: 20px; padding: 14px 14px; margin-bottom: 12px; }
+.ok-title { font-size: 13.5px; font-weight: 800; color: var(--green-deep); letter-spacing: -0.01em; }
+.ok-body { font-size: 12.5px; color: #0B6B48; line-height: 1.55; margin-top: 5px; }
+.ok-cmp { background: rgba(255, 255, 255, .72); border-radius: 14px; padding: 4px 12px; margin-top: 10px; }
+.ok-cmp .cmp-line { border-bottom: 1px solid rgba(0, 158, 102, .14); }
+.ok-cmp .cmp-line span { color: #2F7A5D; font-weight: 600; }
+.ok-cmp .cmp-line b { font-weight: 800; color: var(--text); font-variant-numeric: tabular-nums; text-align: right; }
+.ok-years { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
+.ok-year { font-size: 11px; font-weight: 600; color: #0B6B48; background: rgba(255, 255, 255, .72); border-radius: 8px; padding: 4px 8px; font-variant-numeric: tabular-nums; }
+.ok-year b { font-weight: 800; margin-right: 3px; }
+.ok-note .basis-note { font-size: 11px; color: #3F8770; margin-top: 8px; line-height: 1.5; }
 
 .conc-row { padding: 6px 0; }
 .conc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 11.5px; }
